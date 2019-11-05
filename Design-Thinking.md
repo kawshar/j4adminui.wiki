@@ -182,65 +182,65 @@ according to a numerical order.</span>
 
 ![](media/image15.png)<span dir="ltr"></span>
 
-<span dir="ltr">Cache: Previously there was no dedicated section for
+3.  > <span dir="ltr">Cache: Previously there was no dedicated section for
 Cache and users had to clear cache manually by selecting one by one and
 going to a different page. The Cache card introduces relevant cache data
 and a one-click cache removal system. By</span>
 
-3.  > <span dir="ltr">Global Check-In card is introduced to show the
+4.  > <span dir="ltr">Global Check-In card is introduced to show the
     > system-wide check-in status and shows information on the total
     > number of checked-in items.</span>
 
-4.  > <span dir="ltr">Site Info card presents more informative site
+5.  > <span dir="ltr">Site Info card presents more informative site
     > information with tailor-made icons.</span>
 
-5.  > <span dir="ltr">Quick Draft Article: We have introduced a new way
+6.  > <span dir="ltr">Quick Draft Article: We have introduced a new way
     > to draft articles on the go so that rather than going to the
     > article section and creating a whole new article, users can
     > quickly jot down their ideas right from the dashboard and work on
     > that later.</span>
 
-6.  > <span dir="ltr">Article card presents 5 items for the recent
+7.  > <span dir="ltr">Article card presents 5 items for the recent
     > articles and popular articles side by side with a tab to give
     > users’ insight on the last update of how the articles are
     > performing.</span>
 
-7.  > <span dir="ltr">Recent Activity card shows the overall site
+8.  > <span dir="ltr">Recent Activity card shows the overall site
     > activity chronologically of the admin along with all the site
     > users.</span>
 
-8.  > <span dir="ltr">Joomla News and Events card lets a user stay up to
+9.  > <span dir="ltr">Joomla News and Events card lets a user stay up to
     > date with the community including the latest trends, news, and
     > articles. So that a user never misses out on any update.</span>
 
-9.  > <span dir="ltr">Helpful resources has been missing on the Joomla
+10.  > <span dir="ltr">Helpful resources has been missing on the Joomla
     > backend since the very beginning, there is a need to provide
     > insightful information to help a site admin get started,
     > troubleshoot, and gather overall knowledge regarding maintaining a
     > website. Therefore the Developer Resources card has been
     > introduced with the most necessary links.</span>
 
-10. > <span dir="ltr">In the previous design, we only had the name of
+11. > <span dir="ltr">In the previous design, we only had the name of
     > the logged-in users whereas the new Admin UI introduces the Log-in
     > Users card to show actionable insight and the ability to force
     > logout any recent user right from the Dashboard.</span>
 
-11. > <span dir="ltr">It is absolutely necessary to make helpful
+12. > <span dir="ltr">It is absolutely necessary to make helpful
     > resources available to the new users so that they don’t get lost.
     > Therefore, links to Joomla Shop, How-To tips, Learning Joomla are
     > made available to the Joomla Resources card.</span>
 
-12. > <span dir="ltr">We introduced insightful data on the Privacy
+13. > <span dir="ltr">We introduced insightful data on the Privacy
     > Requests card with color coded information so that it’s more
     > convenient for the users to know the privacy status.</span>
 
-13. > <span dir="ltr">Users now have the freedom to redecorate the
+14. > <span dir="ltr">Users now have the freedom to redecorate the
     > Dashboard by moving cards anywhere on the page.</span>
 
-14. > <span dir="ltr">Users can also expand and collapse any card just
+15. > <span dir="ltr">Users can also expand and collapse any card just
     > by a single click on chevron.</span>
 
-15. > <span dir="ltr">To add a module on the Dashboard now a user has to
+16. > <span dir="ltr">To add a module on the Dashboard now a user has to
     > select a specific module without knowing if it’s published (as
     > there is no indicator) and after choosing the module it cannot be
     > published right away, a title is required which is bothersome (why
@@ -373,7 +373,7 @@ through content without getting lost.</span>
 
 <span dir="ltr"></span>
 
-<span dir="ltr"></span>![](media/image31.png) ![](media/image10.png)
+<span dir="ltr"></span>![](media/image31_1.png)
 
 <span dir="ltr"></span>
 
@@ -403,7 +403,7 @@ below is a comparison with the previous design.</span>
 
 <span dir="ltr">After</span>
 
-<span dir="ltr"></span> ![](media/image33.png)
+## ![](media/image33.jpg)<span dir="ltr"></span>
 
 <span dir="ltr">Below is an explanation of the design principles
 according to a numerical order.</span>
