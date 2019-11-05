@@ -373,7 +373,7 @@ through content without getting lost.</span>
 
 <span dir="ltr"></span>
 
-<span dir="ltr"></span>![](media/image31_1.png)
+<span dir="ltr"></span>![](media/image311.png)
 
 <span dir="ltr"></span>
 
