@@ -1,3 +1,4 @@
+# <span dir="ltr">How we introduced design thinking in Joomla 4 Admin Template</span>
 <span dir="ltr">Joomla has been one of the leading CMSs since 2005.
 However, recently, we are seeing a down curve in its popularity. Its
 market share has gone down. The number of users has been decreasing.
@@ -149,7 +150,7 @@ original Joomla 4 design. However, we have added a few more default
 cards to the dashboard page and made some subtle improvements on a few.
 You can reposition the location of the cards with drag and drop.</span>
 
-![](media/image21.png)<span dir="ltr"></span>
+![](media/image18.png)<span dir="ltr"></span>
 
 <span dir="ltr">Below is an explanation of the design principles
 according to a numerical order.</span>
@@ -179,7 +180,7 @@ according to a numerical order.</span>
     4.  > <span dir="ltr">Show a warning message if an updated is
         > needed.</span>
 
-![](media/image6.png)<span dir="ltr"></span>
+![](media/image15.png)<span dir="ltr"></span>
 
 <span dir="ltr">Cache: Previously there was no dedicated section for
 Cache and users had to clear cache manually by selecting one by one and
@@ -346,7 +347,7 @@ and Site link.</span>
 
 <span dir="ltr"></span>
 
-![](media/image35.png)<span dir="ltr"></span>
+![](media/image2.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -372,7 +373,7 @@ through content without getting lost.</span>
 
 <span dir="ltr"></span>
 
-<span dir="ltr"></span>![](media/image7.png)![](media/image27.png)
+<span dir="ltr"></span>![](media/image31.png) ![](media/image10.png)
 
 <span dir="ltr"></span>
 
@@ -386,7 +387,7 @@ page.</span>
 
 <span dir="ltr"></span>
 
-![](media/image1.png)<span dir="ltr"></span>
+![](media/image3.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -398,11 +399,11 @@ below is a comparison with the previous design.</span>
 
 <span dir="ltr">Before</span>
 
-## ![](media/image14.png)<span dir="ltr"></span>
+## ![](media/image5.png)<span dir="ltr"></span>
 
 <span dir="ltr">After</span>
 
-![](media/image37.jpg)<span dir="ltr"></span>
+<span dir="ltr"></span> ![](media/image33.png)
 
 <span dir="ltr">Below is an explanation of the design principles
 according to a numerical order.</span>
@@ -488,13 +489,13 @@ comparison with the previous design.</span>
 
 <span dir="ltr">Before</span>
 
-![](media/image34.png)<span dir="ltr"></span>
+![](media/image36.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
 <span dir="ltr">After</span>
 
-## ![](media/image38.jpg)<span dir="ltr"></span>
+## ![](media/image34.jpg)<span dir="ltr"></span>
 
 <span dir="ltr">Below is an explanation of the design principles
 according to a numerical order.</span>
@@ -568,7 +569,7 @@ text and 4.5:1 for large text.</span>
 <span dir="ltr">Large text is defined as 14 point (typically 18.66px)
 and bold or larger, or 18 point (typically 24px) or larger.</span>
 
-## ![](media/image33.jpg)<span dir="ltr"></span>
+## ![](media/image27.jpg)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -595,7 +596,7 @@ listed below are added to the Accessibility menu.</span>
 
 <span dir="ltr"></span>
 
-![](media/image30.png)<span dir="ltr"></span>
+![](media/image39.png)<span dir="ltr"></span>
 
 <span dir="ltr">Image: A view of the upcoming Dark Mode</span>
 
@@ -934,7 +935,7 @@ will be implementing.</span>
 
 <span dir="ltr"></span>
 
-![](media/image19.png)<span dir="ltr"></span>
+![](media/image26.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -963,7 +964,7 @@ numerical order.</span>
 
 <span dir="ltr"></span>
 
-![](media/image12.png)<span dir="ltr"></span>
+![](media/image17.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -977,7 +978,7 @@ numerical order.</span>
     > new way to add a new Menu Item without having to leave the listing
     > page (will be implemented).</span>
 
-> ![](media/image3.png)<span dir="ltr"></span>
+> ![](media/image4.png)<span dir="ltr"></span>
 
 2.  > <span dir="ltr">Previously, the Site Menu and Administrator Menu
     > were in different locations but since they share similar
@@ -1007,7 +1008,7 @@ numerical order.</span>
 
 <span dir="ltr"></span>
 
-![](media/image29.png)<span dir="ltr"></span>
+![](media/image20.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1016,7 +1017,7 @@ numerical order.</span>
     > doing so, we have reduced the interaction cost in a significant
     > amount.</span>
 
-![](media/image31.png)<span dir="ltr"></span>
+![](media/image35.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1038,7 +1039,7 @@ section.</span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image22.png)<span dir="ltr"></span>
+![](media/image21.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1046,7 +1047,7 @@ section.</span>
 
 <span dir="ltr"></span>
 
-![](media/image5.png)<span dir="ltr"></span>
+![](media/image7.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1067,11 +1068,11 @@ it easier by creating a proper tree layout with cards.</span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image17.png)<span dir="ltr"></span>
+![](media/image12.png)<span dir="ltr"></span>
 
 <span dir="ltr">After:</span>
 
-![](media/image2.png)<span dir="ltr"></span>
+![](media/image1.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1081,13 +1082,13 @@ it easier by creating a proper tree layout with cards.</span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image25.png)<span dir="ltr"></span>
+![](media/image28.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
 <span dir="ltr">After:</span>
 
-![](media/image39.png)<span dir="ltr"></span>
+![](media/image32.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1128,7 +1129,7 @@ according to a numerical order.</span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image10.png)<span dir="ltr"></span>
+![](media/image9.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1138,7 +1139,7 @@ according to a numerical order.</span>
 
 <span dir="ltr"></span>
 
-![](media/image36.png)<span dir="ltr"></span>
+![](media/image29.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1176,19 +1177,19 @@ according to a numerical order.</span>
 functionalities, we have introduced an integrated menu for System so
 that the System functionalities are always accessible.</span>
 
-![](media/image8.png)<span dir="ltr"></span>
+![](media/image25.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image18.png)<span dir="ltr"></span>
+![](media/image14.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
 <span dir="ltr">After:</span>
 
-![](media/image20.png)<span dir="ltr"></span>
+![](media/image30.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1215,7 +1216,7 @@ that the System functionalities are always accessible.</span>
 
 <span dir="ltr"></span>
 
-![](media/image15.png)<span dir="ltr"></span>
+![](media/image22.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1236,7 +1237,7 @@ process into 5 consecutive steps.</span>
 
 <span dir="ltr"></span>
 
-![](media/image9.png)<span dir="ltr"></span>
+![](media/image11.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1247,7 +1248,7 @@ the form faster.</span>
 
 <span dir="ltr"></span>
 
-![](media/image11.png)<span dir="ltr"></span>
+![](media/image6.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1256,7 +1257,7 @@ password and password indicator as users’ type.</span>
 
 <span dir="ltr"></span>
 
-![](media/image16.png)<span dir="ltr"></span>
+![](media/image19.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1266,7 +1267,7 @@ status.</span>
 
 <span dir="ltr"></span>
 
-![](media/image13.png)<span dir="ltr"></span>
+![](media/image16.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1281,13 +1282,13 @@ preview.</span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image28.png)<span dir="ltr"></span>
+![](media/image37.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
 <span dir="ltr">After:</span>
 
-![](media/image32.png)<span dir="ltr"></span>
+![](media/image38.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1299,7 +1300,7 @@ the system.</span>
 
 <span dir="ltr"></span>
 
-![](media/image23.png)<span dir="ltr"></span>
+![](media/image24.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1320,7 +1321,7 @@ below.</span>
 
 <span dir="ltr">Before:</span>
 
-![](media/image26.png)<span dir="ltr"></span>
+![](media/image23.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1328,7 +1329,7 @@ below.</span>
 
 <span dir="ltr"></span>
 
-![](media/image24.png)<span dir="ltr"></span>
+![](media/image8.png)<span dir="ltr"></span>
 
 <span dir="ltr"></span>
 
@@ -1338,7 +1339,7 @@ below.</span>
     > like Upload from package, Install from URL during installations.
     > And merged them together in a single popup.</span>
 
-![](media/image4.png)<span dir="ltr"></span>
+![](media/image13.png)<span dir="ltr"></span>
 
 2.  > <span dir="ltr">We put the category option on the top left corner
     > so it’s always easily accessible. And made it a collapsible menu
